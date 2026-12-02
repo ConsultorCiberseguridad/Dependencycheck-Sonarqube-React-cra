@@ -1,0 +1,880 @@
+[2026-12-02 13:24:43Z INFO HostContext] No proxy settings were found based on environmental variables (http_proxy/https_proxy/HTTP_PROXY/HTTPS_PROXY)
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known config file 'Runner': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.runner'
+[2026-12-02 13:24:43Z INFO Listener] Runner is built for Windows (X64) - win-x64.
+[2026-12-02 13:24:43Z INFO Listener] RuntimeInformation: Microsoft Windows 10.0.26100.
+[2026-12-02 13:24:43Z INFO Listener] Version: 2.338.2
+[2026-12-02 13:24:43Z INFO Listener] Commit: d1eb12d4b115c301201de27d667284e1a80f2ab5
+[2026-12-02 13:24:43Z INFO Listener] Culture: en-US
+[2026-12-02 13:24:43Z INFO Listener] UI Culture: es-MX
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO Listener] Validating directory permissions for: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO CommandLineParser] Parse
+[2026-12-02 13:24:43Z INFO CommandLineParser] Parsing 1 args
+[2026-12-02 13:24:43Z INFO CommandLineParser] parsing argument
+[2026-12-02 13:24:43Z INFO CommandLineParser] HasArgs: False
+[2026-12-02 13:24:43Z INFO CommandLineParser] Adding Command: run
+[2026-12-02 13:24:43Z INFO Listener] Arguments parsed
+[2026-12-02 13:24:43Z INFO Runner] ExecuteCommand
+[2026-12-02 13:24:43Z INFO ConfigurationStore] currentAssemblyLocation: C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin\Runner.Listener.dll
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO ConfigurationStore] binPath: C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO ConfigurationStore] RootFolder: C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known config file 'Runner': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.runner'
+[2026-12-02 13:24:43Z INFO ConfigurationStore] ConfigFilePath: C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.runner
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known config file 'MigratedRunner': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.runner_migrated'
+[2026-12-02 13:24:43Z INFO ConfigurationStore] MigratedConfigFilePath: C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.runner_migrated
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials'
+[2026-12-02 13:24:43Z INFO ConfigurationStore] CredFilePath: C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known config file 'MigratedCredentials': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_migrated'
+[2026-12-02 13:24:43Z INFO ConfigurationStore] MigratedCredFilePath: C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_migrated
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known config file 'Service': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.service'
+[2026-12-02 13:24:43Z INFO ConfigurationStore] ServiceConfigFilePath: C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.service
+[2026-12-02 13:24:43Z INFO CommandSettings] Flag 'help': 'False'
+[2026-12-02 13:24:43Z INFO CommandSettings] Flag 'version': 'False'
+[2026-12-02 13:24:43Z INFO CommandSettings] Flag 'commit': 'False'
+[2026-12-02 13:24:43Z INFO CommandSettings] Flag 'check': 'False'
+[2026-12-02 13:24:43Z INFO CommandSettings] Command 'configure': 'False'
+[2026-12-02 13:24:43Z INFO CommandSettings] Command 'remove': 'False'
+[2026-12-02 13:24:43Z INFO CommandSettings] Command 'warmup': 'False'
+[2026-12-02 13:24:43Z INFO ConfigurationManager] LoadSettings
+[2026-12-02 13:24:43Z INFO ConfigurationStore] IsConfigured()
+[2026-12-02 13:24:43Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-02 13:24:43Z INFO ConfigurationManager] Is configured: True
+[2026-12-02 13:24:43Z INFO ConfigurationStore] Read setting file: 453 chars
+[2026-12-02 13:24:43Z INFO ConfigurationManager] Settings Loaded
+[2026-12-02 13:24:43Z INFO ConfigurationStore] IsServiceConfigured()
+[2026-12-02 13:24:43Z INFO ConfigurationStore] IsServiceConfigured: False
+[2026-12-02 13:24:43Z INFO CommandSettings] Command 'run': 'True'
+[2026-12-02 13:24:43Z INFO ConfigurationStore] IsConfigured()
+[2026-12-02 13:24:43Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-02 13:24:43Z INFO ConfigurationManager] Is configured: True
+[2026-12-02 13:24:43Z INFO Runner] Could not parse the argument value '' for StartupType. Defaulting to Manual
+[2026-12-02 13:24:43Z INFO Runner] Set runner startup type - Manual
+[2026-12-02 13:24:43Z INFO CommandSettings] Flag 'once': 'False'
+[2026-12-02 13:24:43Z INFO CommandSettings] Flag 'once': 'False'
+[2026-12-02 13:24:43Z INFO Runner] RunAsync
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Work': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\_work'
+[2026-12-02 13:24:43Z INFO Runner] Validating directory permissions for: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\_work'
+[2026-12-02 13:24:43Z INFO ConfigurationManager] LoadMigratedSettings
+[2026-12-02 13:24:43Z INFO ConfigurationStore] IsMigratedConfigured()
+[2026-12-02 13:24:43Z INFO ConfigurationStore] IsMigratedConfigured: True
+[2026-12-02 13:24:43Z INFO ConfigurationStore] Read migrated setting file: 453 chars
+[2026-12-02 13:24:43Z INFO ConfigurationManager] Migrated Settings Loaded
+[2026-12-02 13:24:43Z INFO Runner] Loaded migrated settings from .runner_migrated file
+[2026-12-02 13:24:43Z INFO Runner] {
+  "AgentId": 21,
+  "AgentName": "dependencychecksonarqubereact",
+  "PoolId": 1,
+  "PoolName": "Default",
+  "ServerUrl": "https://pipelinesghubeus10.actions.githubusercontent.com/IShMqXnyOboouoGWrjO7P3nR0c7KmgEuoWB3uDPqN9wjpcapmv/",
+  "GitHubUrl": "https://github.com/ConsultorCiberseguridad/Dependencycheck-Sonarqube-React-cra",
+  "WorkFolder": "_work",
+  "UseV2Flow": true,
+  "ServerUrlV2": "https://broker.actions.githubusercontent.com/"
+}
+[2026-12-02 13:24:43Z INFO Runner] Attempting to create session using migrated settings
+[2026-12-02 13:24:43Z INFO Runner] Using BrokerMessageListener
+[2026-12-02 13:24:43Z INFO BrokerMessageListener] Using provided settings
+[2026-12-02 13:24:43Z INFO BrokerMessageListener] Using migrated settings from .runner_migrated
+[2026-12-02 13:24:43Z INFO BrokerMessageListener] {
+  "AgentId": 21,
+  "AgentName": "dependencychecksonarqubereact",
+  "PoolId": 1,
+  "PoolName": "Default",
+  "ServerUrl": "https://pipelinesghubeus10.actions.githubusercontent.com/IShMqXnyOboouoGWrjO7P3nR0c7KmgEuoWB3uDPqN9wjpcapmv/",
+  "GitHubUrl": "https://github.com/ConsultorCiberseguridad/Dependencycheck-Sonarqube-React-cra",
+  "WorkFolder": "_work",
+  "UseV2Flow": true,
+  "ServerUrlV2": "https://broker.actions.githubusercontent.com/"
+}
+[2026-12-02 13:24:43Z INFO BrokerMessageListener] Loading Credentials
+[2026-12-02 13:24:43Z INFO ConfigurationStore] HasCredentials()
+[2026-12-02 13:24:43Z INFO ConfigurationStore] stored True
+[2026-12-02 13:24:43Z INFO CredentialManager] GetCredentialProvider
+[2026-12-02 13:24:43Z INFO CredentialManager] Creating type OAuth
+[2026-12-02 13:24:43Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:24:43Z INFO HostContext] Well known directory 'Root': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react'
+[2026-12-02 13:24:43Z INFO HostContext] Well known config file 'RSACredentials': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams'
+[2026-12-02 13:24:43Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 13:24:43Z INFO BrokerMessageListener] Attempt to create session.
+[2026-12-02 13:24:43Z INFO BrokerMessageListener] Connecting to the Broker Server...
+[2026-12-02 13:24:43Z INFO ConfigurationStore] HasCredentials()
+[2026-12-02 13:24:43Z INFO ConfigurationStore] stored True
+[2026-12-02 13:24:43Z INFO CredentialManager] GetCredentialProvider
+[2026-12-02 13:24:43Z INFO CredentialManager] Creating type OAuth
+[2026-12-02 13:24:43Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-02 13:24:43Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 13:24:43Z INFO BrokerMessageListener] VssConnection created
+[2026-12-02 13:24:43Z INFO BrokerMessageListener] Connecting to the Runner server...
+[2026-12-02 13:24:43Z INFO RunnerServer] EstablishVssConnection
+[2026-12-02 13:24:43Z INFO RunnerServer] Establish connection with 100 seconds timeout.
+[2026-12-02 13:24:44Z INFO GitHubActionsService] Starting operation Location.GetConnectionData
+[2026-12-02 13:24:44Z INFO RunnerServer] EstablishVssConnection
+[2026-12-02 13:24:44Z INFO RunnerServer] Establish connection with 60 seconds timeout.
+[2026-12-02 13:24:44Z INFO GitHubActionsService] Starting operation Location.GetConnectionData
+[2026-12-02 13:24:44Z INFO RunnerServer] EstablishVssConnection
+[2026-12-02 13:24:44Z INFO RunnerServer] Establish connection with 60 seconds timeout.
+[2026-12-02 13:24:44Z INFO GitHubActionsService] Starting operation Location.GetConnectionData
+[2026-12-02 13:24:45Z INFO GitHubActionsService] Finished operation Location.GetConnectionData
+[2026-12-02 13:24:45Z INFO GitHubActionsService] Finished operation Location.GetConnectionData
+[2026-12-02 13:24:45Z INFO GitHubActionsService] Finished operation Location.GetConnectionData
+[2026-12-02 13:24:45Z INFO BrokerMessageListener] VssConnection created
+[2026-12-02 13:24:45Z INFO Terminal] WRITE LINE: 
+[2026-12-02 13:24:45Z INFO Terminal] WRITE LINE: 
+[2026-12-02 13:24:45Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 13:24:45Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 13:24:46Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 13:24:46Z INFO BrokerMessageListener] Session created.
+[2026-12-02 13:24:46Z INFO Runner] Successfully created session with migrated settings
+[2026-12-02 13:24:46Z INFO Terminal] WRITE LINE: Current runner version: '2.338.2'
+[2026-12-02 13:24:46Z INFO Terminal] WRITE LINE: 2026-12-02 13:24:46Z: Listening for Jobs
+[2026-12-02 13:24:46Z INFO JobDispatcher] Set runner/worker IPC timeout to 30 seconds.
+[2026-12-02 13:25:09Z INFO BrokerMessageListener] Acknowledging runner request 'f31b511a-d056-53f5-9eb3-46c4881c36de'.
+[2026-12-02 13:25:09Z INFO ConfigurationStore] HasCredentials()
+[2026-12-02 13:25:09Z INFO ConfigurationStore] stored True
+[2026-12-02 13:25:09Z INFO CredentialManager] GetCredentialProvider
+[2026-12-02 13:25:09Z INFO CredentialManager] Creating type OAuth
+[2026-12-02 13:25:09Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-02 13:25:09Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 13:25:09Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 13:25:09Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 13:25:10Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 13:25:12Z INFO JobDispatcher] Job request 0 for plan 6762991b-947b-8341-9371-9673f5170f66 job f31b511a-d056-53f5-9eb3-46c4881c36de received.
+[2026-12-02 13:25:12Z INFO JobDispatcher] Pull OrchestrationId 6762991b-947b-8341-9371-9673f5170f66.dependency-check.__default from JWT claims
+[2026-12-02 13:25:12Z INFO BrokerMessageListener] Received job status event. JobState: Busy
+[2026-12-02 13:25:12Z INFO BrokerMessageListener] _getMessagesTokenSource is already disposed.
+[2026-12-02 13:25:12Z INFO Terminal] WRITE LINE: 2026-12-02 13:25:12Z: Running job: dependency-check
+[2026-12-02 13:25:12Z INFO JobDispatcher] Start renew job request 0 for job f31b511a-d056-53f5-9eb3-46c4881c36de.
+[2026-12-02 13:25:13Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:35:13 PM
+[2026-12-02 13:25:13Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin\Runner.Worker.exe'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 1916 2000'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2026-12-02 13:25:13Z INFO ProcessInvokerWrapper] Process started with process id 2764, waiting for process exit.
+[2026-12-02 13:25:13Z INFO JobDispatcher] Send job request message to worker for job f31b511a-d056-53f5-9eb3-46c4881c36de.
+[2026-12-02 13:25:13Z INFO ProcessChannel] Sending message of length 30753, with hash '3fe19dcd8cf4026f4fe25c3692899580d646c2be3eafed5948b99dc59de1fde3'
+[2026-12-02 13:25:13Z INFO JobNotification] Entering JobStarted Notification
+[2026-12-02 13:25:13Z INFO JobNotification] Entering StartMonitor
+[2026-12-02 13:26:13Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:36:13 PM
+[2026-12-02 13:27:14Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:37:14 PM
+[2026-12-02 13:28:14Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:38:14 PM
+[2026-12-02 13:29:14Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:39:14 PM
+[2026-12-02 13:30:14Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:40:14 PM
+[2026-12-02 13:31:14Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:41:15 PM
+[2026-12-02 13:32:15Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:42:15 PM
+[2026-12-02 13:33:15Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:43:15 PM
+[2026-12-02 13:34:15Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:44:16 PM
+[2026-12-02 13:35:16Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:45:16 PM
+[2026-12-02 13:36:16Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:46:16 PM
+[2026-12-02 13:37:16Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:47:16 PM
+[2026-12-02 13:38:16Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:48:16 PM
+[2026-12-02 13:39:17Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:49:17 PM
+[2026-12-02 13:40:17Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:50:17 PM
+[2026-12-02 13:41:17Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:51:17 PM
+[2026-12-02 13:42:17Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:52:18 PM
+[2026-12-02 13:43:19Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:53:19 PM
+[2026-12-02 13:44:19Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:54:20 PM
+[2026-12-02 13:45:20Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:55:20 PM
+[2026-12-02 13:46:20Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:56:20 PM
+[2026-12-02 13:47:20Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:57:20 PM
+[2026-12-02 13:48:21Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:58:21 PM
+[2026-12-02 13:49:22Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 1:59:22 PM
+[2026-12-02 13:50:22Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:00:22 PM
+[2026-12-02 13:51:22Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:01:22 PM
+[2026-12-02 13:52:22Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:02:23 PM
+[2026-12-02 13:53:23Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:03:23 PM
+[2026-12-02 13:54:23Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:04:23 PM
+[2026-12-02 13:55:23Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:05:23 PM
+[2026-12-02 13:56:23Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:06:24 PM
+[2026-12-02 13:57:24Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:07:24 PM
+[2026-12-02 13:58:24Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:08:24 PM
+[2026-12-02 13:59:24Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:09:24 PM
+[2026-12-02 14:00:25Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:10:25 PM
+[2026-12-02 14:01:25Z INFO JobDispatcher] Successfully renew job f31b511a-d056-53f5-9eb3-46c4881c36de, job is valid till 12/2/2026 2:11:26 PM
+[2026-12-02 14:01:54Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 14:01:54Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 14:01:54Z INFO ProcessInvokerWrapper] Finished process 2764 with exit code 102, and elapsed time 00:36:41.0045084.
+[2026-12-02 14:01:54Z INFO JobDispatcher] Worker finished for job f31b511a-d056-53f5-9eb3-46c4881c36de. Code: 102
+[2026-12-02 14:01:54Z INFO JobDispatcher] finish job request for job f31b511a-d056-53f5-9eb3-46c4881c36de with result: Failed
+[2026-12-02 14:01:54Z INFO Terminal] WRITE LINE: 2026-12-02 14:01:54Z: Job dependency-check completed with result: Failed
+[2026-12-02 14:01:54Z INFO JobDispatcher] Stop renew job request for job f31b511a-d056-53f5-9eb3-46c4881c36de.
+[2026-12-02 14:01:54Z INFO JobDispatcher] job renew has been cancelled, stop renew job f31b511a-d056-53f5-9eb3-46c4881c36de.
+[2026-12-02 14:01:54Z INFO JobNotification] Entering JobCompleted Notification
+[2026-12-02 14:01:54Z INFO JobNotification] Entering EndMonitor
+[2026-12-02 14:01:54Z INFO BrokerMessageListener] Received job status event. JobState: Online
+[2026-12-02 14:01:54Z WARN GitHubActionsService] GET request to https://broker.actions.githubusercontent.com/message?sessionId=bc62e686-256d-4277-b3ca-440beaed9fbd&status=Busy&runnerVersion=2.338.2&os=Windows&architecture=X64&disableUpdate=false has been cancelled.
+[2026-12-02 14:01:54Z ERR  BrokerServer] Catch exception during request
+[2026-12-02 14:01:54Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpRequestMessage message, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Uri requestUri, HttpContent content, IEnumerable`1 queryParameters, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at GitHub.Actions.RunService.WebApi.BrokerHttpClient.GetRunnerMessageAsync(Nullable`1 sessionId, String runnerVersion, Nullable`1 status, String os, String architecture, Nullable`1 disableUpdate, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.BrokerServer.<>c__DisplayClass9_0.<<GetRunnerMessageAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-12-02 14:01:54Z ERR  BrokerServer] #####################################################
+[2026-12-02 14:01:54Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[2026-12-02 14:01:54Z ERR  BrokerServer] #####################################################
+[2026-12-02 14:01:54Z ERR  BrokerServer] System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+[2026-12-02 14:01:54Z ERR  BrokerServer] #####################################################
+[2026-12-02 14:01:54Z ERR  BrokerServer] System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+[2026-12-02 14:01:54Z WARN BrokerServer] Back off 7.534 seconds before next retry. 4 attempt left.
+[2026-12-02 14:01:54Z INFO BrokerMessageListener] Get messages has been cancelled using local token source. Continue to get messages with new status.
+[2026-12-02 14:12:52Z INFO BrokerMessageListener] Acknowledging runner request 'aaae1b32-909f-51e0-98e0-00146394dca6'.
+[2026-12-02 14:12:52Z INFO ConfigurationStore] HasCredentials()
+[2026-12-02 14:12:52Z INFO ConfigurationStore] stored True
+[2026-12-02 14:12:52Z INFO CredentialManager] GetCredentialProvider
+[2026-12-02 14:12:52Z INFO CredentialManager] Creating type OAuth
+[2026-12-02 14:12:52Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-02 14:12:52Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 14:12:52Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 14:12:52Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 14:12:53Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 14:12:55Z INFO JobDispatcher] Job request 0 for plan 1fa72961-4b9e-825a-ba7c-d88e688f284e job aaae1b32-909f-51e0-98e0-00146394dca6 received.
+[2026-12-02 14:12:55Z INFO JobDispatcher] Pull OrchestrationId 1fa72961-4b9e-825a-ba7c-d88e688f284e.dependency-check.__default from JWT claims
+[2026-12-02 14:12:55Z INFO BrokerMessageListener] Received job status event. JobState: Busy
+[2026-12-02 14:12:55Z INFO BrokerMessageListener] _getMessagesTokenSource is already disposed.
+[2026-12-02 14:12:55Z INFO JobDispatcher] Job request f31b511a-d056-53f5-9eb3-46c4881c36de processed succeed.
+[2026-12-02 14:12:55Z INFO Terminal] WRITE LINE: 2026-12-02 14:12:55Z: Running job: dependency-check
+[2026-12-02 14:12:55Z INFO JobDispatcher] Start renew job request 0 for job aaae1b32-909f-51e0-98e0-00146394dca6.
+[2026-12-02 14:12:55Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:22:55 PM
+[2026-12-02 14:12:55Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin\Runner.Worker.exe'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 1496 1844'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2026-12-02 14:12:55Z INFO ProcessInvokerWrapper] Process started with process id 12800, waiting for process exit.
+[2026-12-02 14:12:55Z INFO JobDispatcher] Send job request message to worker for job aaae1b32-909f-51e0-98e0-00146394dca6.
+[2026-12-02 14:12:55Z INFO ProcessChannel] Sending message of length 30642, with hash '9d2f924f35556a52af4851f8c63b9a58dc2319b4591d01bb40bb9b90946a8b60'
+[2026-12-02 14:12:56Z INFO JobNotification] Entering JobStarted Notification
+[2026-12-02 14:12:56Z INFO JobNotification] Entering StartMonitor
+[2026-12-02 14:13:55Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:23:56 PM
+[2026-12-02 14:14:56Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:24:56 PM
+[2026-12-02 14:15:05Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 14:15:06Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 14:15:56Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:25:56 PM
+[2026-12-02 14:16:59Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:26:59 PM
+[2026-12-02 14:17:59Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:28:00 PM
+[2026-12-02 14:19:00Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:29:00 PM
+[2026-12-02 14:20:00Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:30:00 PM
+[2026-12-02 14:21:00Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:31:00 PM
+[2026-12-02 14:22:00Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:32:01 PM
+[2026-12-02 14:23:01Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:33:01 PM
+[2026-12-02 14:24:01Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:34:01 PM
+[2026-12-02 14:25:01Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:35:02 PM
+[2026-12-02 14:26:02Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:36:02 PM
+[2026-12-02 14:27:02Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:37:02 PM
+[2026-12-02 14:28:03Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:38:03 PM
+[2026-12-02 14:29:03Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:39:03 PM
+[2026-12-02 14:30:03Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:40:04 PM
+[2026-12-02 14:31:04Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:41:04 PM
+[2026-12-02 14:32:04Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:42:04 PM
+[2026-12-02 14:33:04Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:43:04 PM
+[2026-12-02 14:34:04Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:44:05 PM
+[2026-12-02 14:35:05Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:45:05 PM
+[2026-12-02 14:36:05Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:46:05 PM
+[2026-12-02 14:37:05Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:47:05 PM
+[2026-12-02 14:38:06Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:48:06 PM
+[2026-12-02 14:39:06Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:49:06 PM
+[2026-12-02 14:40:06Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:50:06 PM
+[2026-12-02 14:41:06Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:51:06 PM
+[2026-12-02 14:42:06Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:52:07 PM
+[2026-12-02 14:43:07Z INFO JobDispatcher] Successfully renew job aaae1b32-909f-51e0-98e0-00146394dca6, job is valid till 12/2/2026 2:53:07 PM
+[2026-12-02 14:43:33Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 14:43:33Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 14:43:33Z INFO ProcessInvokerWrapper] Finished process 12800 with exit code 100, and elapsed time 00:30:37.3782998.
+[2026-12-02 14:43:33Z INFO JobDispatcher] Worker finished for job aaae1b32-909f-51e0-98e0-00146394dca6. Code: 100
+[2026-12-02 14:43:33Z INFO JobDispatcher] finish job request for job aaae1b32-909f-51e0-98e0-00146394dca6 with result: Succeeded
+[2026-12-02 14:43:33Z INFO Terminal] WRITE LINE: 2026-12-02 14:43:33Z: Job dependency-check completed with result: Succeeded
+[2026-12-02 14:43:33Z INFO JobDispatcher] Stop renew job request for job aaae1b32-909f-51e0-98e0-00146394dca6.
+[2026-12-02 14:43:33Z INFO JobDispatcher] job renew has been cancelled, stop renew job aaae1b32-909f-51e0-98e0-00146394dca6.
+[2026-12-02 14:43:33Z INFO JobNotification] Entering JobCompleted Notification
+[2026-12-02 14:43:33Z INFO JobNotification] Entering EndMonitor
+[2026-12-02 14:43:33Z INFO BrokerMessageListener] Received job status event. JobState: Online
+[2026-12-02 14:43:33Z WARN GitHubActionsService] GET request to https://broker.actions.githubusercontent.com/message?sessionId=bc62e686-256d-4277-b3ca-440beaed9fbd&status=Busy&runnerVersion=2.338.2&os=Windows&architecture=X64&disableUpdate=false has been cancelled.
+[2026-12-02 14:43:33Z ERR  BrokerServer] Catch exception during request
+[2026-12-02 14:43:33Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpRequestMessage message, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Uri requestUri, HttpContent content, IEnumerable`1 queryParameters, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at GitHub.Actions.RunService.WebApi.BrokerHttpClient.GetRunnerMessageAsync(Nullable`1 sessionId, String runnerVersion, Nullable`1 status, String os, String architecture, Nullable`1 disableUpdate, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.BrokerServer.<>c__DisplayClass9_0.<<GetRunnerMessageAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-12-02 14:43:33Z ERR  BrokerServer] #####################################################
+[2026-12-02 14:43:33Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[2026-12-02 14:43:33Z ERR  BrokerServer] #####################################################
+[2026-12-02 14:43:33Z ERR  BrokerServer] System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+[2026-12-02 14:43:33Z ERR  BrokerServer] #####################################################
+[2026-12-02 14:43:33Z ERR  BrokerServer] System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+[2026-12-02 14:43:33Z WARN BrokerServer] Back off 5.878 seconds before next retry. 4 attempt left.
+[2026-12-02 14:43:33Z INFO BrokerMessageListener] Get messages has been cancelled using local token source. Continue to get messages with new status.
+[2026-12-02 14:43:33Z INFO BrokerMessageListener] Acknowledging runner request '0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef'.
+[2026-12-02 14:43:34Z INFO ConfigurationStore] HasCredentials()
+[2026-12-02 14:43:34Z INFO ConfigurationStore] stored True
+[2026-12-02 14:43:34Z INFO CredentialManager] GetCredentialProvider
+[2026-12-02 14:43:34Z INFO CredentialManager] Creating type OAuth
+[2026-12-02 14:43:34Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-02 14:43:34Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 14:43:34Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 14:43:34Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 14:43:34Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 14:43:36Z INFO JobDispatcher] Job request 0 for plan 1fa72961-4b9e-825a-ba7c-d88e688f284e job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef received.
+[2026-12-02 14:43:36Z INFO JobDispatcher] Pull OrchestrationId 1fa72961-4b9e-825a-ba7c-d88e688f284e.sonarqube.__default from JWT claims
+[2026-12-02 14:43:36Z INFO BrokerMessageListener] Received job status event. JobState: Busy
+[2026-12-02 14:43:36Z INFO BrokerMessageListener] _getMessagesTokenSource is already disposed.
+[2026-12-02 14:43:36Z INFO JobDispatcher] Job request aaae1b32-909f-51e0-98e0-00146394dca6 processed succeed.
+[2026-12-02 14:43:36Z INFO Terminal] WRITE LINE: 2026-12-02 14:43:36Z: Running job: sonarqube
+[2026-12-02 14:43:36Z INFO JobDispatcher] Start renew job request 0 for job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef.
+[2026-12-02 14:43:36Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 2:53:37 PM
+[2026-12-02 14:43:36Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin\Runner.Worker.exe'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 1992 1536'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2026-12-02 14:43:36Z INFO ProcessInvokerWrapper] Process started with process id 4920, waiting for process exit.
+[2026-12-02 14:43:36Z INFO JobDispatcher] Send job request message to worker for job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef.
+[2026-12-02 14:43:36Z INFO ProcessChannel] Sending message of length 29585, with hash '6ce0095ac8bbaf49b43f18f148423f6ee410a3cd193a9b5afad0ae24b415a523'
+[2026-12-02 14:43:37Z INFO JobNotification] Entering JobStarted Notification
+[2026-12-02 14:43:37Z INFO JobNotification] Entering StartMonitor
+[2026-12-02 14:44:37Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 2:54:37 PM
+[2026-12-02 14:45:37Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 2:55:37 PM
+[2026-12-02 14:46:38Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 2:56:38 PM
+[2026-12-02 14:47:39Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 2:57:39 PM
+[2026-12-02 14:48:39Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 2:58:39 PM
+[2026-12-02 14:49:39Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 2:59:40 PM
+[2026-12-02 14:50:40Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:00:40 PM
+[2026-12-02 14:51:40Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:01:40 PM
+[2026-12-02 14:52:40Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:02:40 PM
+[2026-12-02 14:53:44Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:03:45 PM
+[2026-12-02 14:54:45Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:04:45 PM
+[2026-12-02 14:55:45Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:05:45 PM
+[2026-12-02 14:56:46Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:06:46 PM
+[2026-12-02 14:57:46Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:07:46 PM
+[2026-12-02 14:58:46Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:08:46 PM
+[2026-12-02 14:59:46Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:09:46 PM
+[2026-12-02 15:00:47Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:10:47 PM
+[2026-12-02 15:01:47Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:11:47 PM
+[2026-12-02 15:02:47Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:12:47 PM
+[2026-12-02 15:03:47Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:13:48 PM
+[2026-12-02 15:04:48Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:14:48 PM
+[2026-12-02 15:05:22Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 15:05:22Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 15:05:48Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:15:48 PM
+[2026-12-02 15:06:48Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:16:48 PM
+[2026-12-02 15:07:48Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:17:48 PM
+[2026-12-02 15:08:49Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:18:49 PM
+[2026-12-02 15:09:49Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:19:49 PM
+[2026-12-02 15:10:49Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:20:49 PM
+[2026-12-02 15:11:49Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:21:49 PM
+[2026-12-02 15:12:49Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:22:50 PM
+[2026-12-02 15:13:50Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:23:50 PM
+[2026-12-02 15:14:50Z INFO JobDispatcher] Successfully renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef, job is valid till 12/2/2026 3:24:50 PM
+[2026-12-02 15:15:30Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 15:15:30Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 15:15:30Z INFO ProcessInvokerWrapper] Finished process 4920 with exit code 102, and elapsed time 00:31:53.4909277.
+[2026-12-02 15:15:30Z INFO JobDispatcher] Worker finished for job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef. Code: 102
+[2026-12-02 15:15:30Z INFO JobDispatcher] finish job request for job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef with result: Failed
+[2026-12-02 15:15:30Z INFO Terminal] WRITE LINE: 2026-12-02 15:15:30Z: Job sonarqube completed with result: Failed
+[2026-12-02 15:15:30Z INFO JobDispatcher] Stop renew job request for job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef.
+[2026-12-02 15:15:30Z INFO JobDispatcher] job renew has been cancelled, stop renew job 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef.
+[2026-12-02 15:15:30Z INFO JobNotification] Entering JobCompleted Notification
+[2026-12-02 15:15:30Z INFO JobNotification] Entering EndMonitor
+[2026-12-02 15:15:30Z INFO BrokerMessageListener] Received job status event. JobState: Online
+[2026-12-02 15:15:30Z WARN GitHubActionsService] GET request to https://broker.actions.githubusercontent.com/message?sessionId=bc62e686-256d-4277-b3ca-440beaed9fbd&status=Busy&runnerVersion=2.338.2&os=Windows&architecture=X64&disableUpdate=false has been cancelled.
+[2026-12-02 15:15:30Z ERR  BrokerServer] Catch exception during request
+[2026-12-02 15:15:30Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpRequestMessage message, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Uri requestUri, HttpContent content, IEnumerable`1 queryParameters, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at GitHub.Actions.RunService.WebApi.BrokerHttpClient.GetRunnerMessageAsync(Nullable`1 sessionId, String runnerVersion, Nullable`1 status, String os, String architecture, Nullable`1 disableUpdate, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.BrokerServer.<>c__DisplayClass9_0.<<GetRunnerMessageAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-12-02 15:15:30Z ERR  BrokerServer] #####################################################
+[2026-12-02 15:15:30Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[2026-12-02 15:15:30Z ERR  BrokerServer] #####################################################
+[2026-12-02 15:15:30Z ERR  BrokerServer] System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+[2026-12-02 15:15:30Z ERR  BrokerServer] #####################################################
+[2026-12-02 15:15:30Z ERR  BrokerServer] System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+[2026-12-02 15:15:30Z WARN BrokerServer] Back off 5.437 seconds before next retry. 4 attempt left.
+[2026-12-02 15:15:30Z INFO BrokerMessageListener] Get messages has been cancelled using local token source. Continue to get messages with new status.
+[2026-12-02 15:19:18Z INFO BrokerMessageListener] Acknowledging runner request 'd50f925f-e04d-5944-96cb-3d6a0fc35348'.
+[2026-12-02 15:19:18Z INFO ConfigurationStore] HasCredentials()
+[2026-12-02 15:19:18Z INFO ConfigurationStore] stored True
+[2026-12-02 15:19:18Z INFO CredentialManager] GetCredentialProvider
+[2026-12-02 15:19:18Z INFO CredentialManager] Creating type OAuth
+[2026-12-02 15:19:18Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-02 15:19:18Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 15:19:18Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 15:19:18Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 15:19:19Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 15:19:21Z INFO JobDispatcher] Job request 0 for plan 096e517a-a9d6-8e3e-bf8e-4af45949337f job d50f925f-e04d-5944-96cb-3d6a0fc35348 received.
+[2026-12-02 15:19:21Z INFO JobDispatcher] Pull OrchestrationId 096e517a-a9d6-8e3e-bf8e-4af45949337f.dependency-check.__default from JWT claims
+[2026-12-02 15:19:21Z INFO BrokerMessageListener] Received job status event. JobState: Busy
+[2026-12-02 15:19:21Z INFO BrokerMessageListener] _getMessagesTokenSource is already disposed.
+[2026-12-02 15:19:21Z INFO JobDispatcher] Job request 0fc26fdd-31b9-5417-8eb4-fbb0b6a05fef processed succeed.
+[2026-12-02 15:19:21Z INFO Terminal] WRITE LINE: 2026-12-02 15:19:21Z: Running job: dependency-check
+[2026-12-02 15:19:21Z INFO JobDispatcher] Start renew job request 0 for job d50f925f-e04d-5944-96cb-3d6a0fc35348.
+[2026-12-02 15:19:21Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:29:21 PM
+[2026-12-02 15:19:21Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin\Runner.Worker.exe'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 2348 2360'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2026-12-02 15:19:21Z INFO ProcessInvokerWrapper] Process started with process id 3148, waiting for process exit.
+[2026-12-02 15:19:21Z INFO JobDispatcher] Send job request message to worker for job d50f925f-e04d-5944-96cb-3d6a0fc35348.
+[2026-12-02 15:19:21Z INFO ProcessChannel] Sending message of length 30639, with hash '2cd2a28d71df4c8020c13bace33587660a0ab927f6406bb2df39c3bfea338afc'
+[2026-12-02 15:19:22Z INFO JobNotification] Entering JobStarted Notification
+[2026-12-02 15:19:22Z INFO JobNotification] Entering StartMonitor
+[2026-12-02 15:20:22Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:30:22 PM
+[2026-12-02 15:21:22Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:31:22 PM
+[2026-12-02 15:22:24Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:32:22 PM
+[2026-12-02 15:23:24Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:33:25 PM
+[2026-12-02 15:24:25Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:34:25 PM
+[2026-12-02 15:25:25Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:35:25 PM
+[2026-12-02 15:26:26Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:36:26 PM
+[2026-12-02 15:27:26Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:37:26 PM
+[2026-12-02 15:28:27Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:38:27 PM
+[2026-12-02 15:29:30Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:39:28 PM
+[2026-12-02 15:30:30Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:40:30 PM
+[2026-12-02 15:31:30Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:41:30 PM
+[2026-12-02 15:32:30Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:42:31 PM
+[2026-12-02 15:33:31Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:43:31 PM
+[2026-12-02 15:34:31Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:44:31 PM
+[2026-12-02 15:35:31Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:45:31 PM
+[2026-12-02 15:36:32Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:46:32 PM
+[2026-12-02 15:37:32Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:47:32 PM
+[2026-12-02 15:38:32Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:48:32 PM
+[2026-12-02 15:39:32Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:49:32 PM
+[2026-12-02 15:40:32Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:50:33 PM
+[2026-12-02 15:41:33Z INFO JobDispatcher] Successfully renew job d50f925f-e04d-5944-96cb-3d6a0fc35348, job is valid till 12/2/2026 3:51:33 PM
+[2026-12-02 15:42:00Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 15:42:00Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 15:42:00Z INFO ProcessInvokerWrapper] Finished process 3148 with exit code 100, and elapsed time 00:22:38.8358931.
+[2026-12-02 15:42:00Z INFO JobDispatcher] Worker finished for job d50f925f-e04d-5944-96cb-3d6a0fc35348. Code: 100
+[2026-12-02 15:42:00Z INFO JobDispatcher] finish job request for job d50f925f-e04d-5944-96cb-3d6a0fc35348 with result: Succeeded
+[2026-12-02 15:42:00Z INFO Terminal] WRITE LINE: 2026-12-02 15:42:00Z: Job dependency-check completed with result: Succeeded
+[2026-12-02 15:42:00Z INFO JobDispatcher] Stop renew job request for job d50f925f-e04d-5944-96cb-3d6a0fc35348.
+[2026-12-02 15:42:00Z INFO JobDispatcher] job renew has been cancelled, stop renew job d50f925f-e04d-5944-96cb-3d6a0fc35348.
+[2026-12-02 15:42:00Z INFO JobNotification] Entering JobCompleted Notification
+[2026-12-02 15:42:00Z INFO JobNotification] Entering EndMonitor
+[2026-12-02 15:42:00Z INFO BrokerMessageListener] Received job status event. JobState: Online
+[2026-12-02 15:42:00Z WARN GitHubActionsService] GET request to https://broker.actions.githubusercontent.com/message?sessionId=bc62e686-256d-4277-b3ca-440beaed9fbd&status=Busy&runnerVersion=2.338.2&os=Windows&architecture=X64&disableUpdate=false has been cancelled.
+[2026-12-02 15:42:00Z ERR  BrokerServer] Catch exception during request
+[2026-12-02 15:42:00Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpRequestMessage message, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Uri requestUri, HttpContent content, IEnumerable`1 queryParameters, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at GitHub.Actions.RunService.WebApi.BrokerHttpClient.GetRunnerMessageAsync(Nullable`1 sessionId, String runnerVersion, Nullable`1 status, String os, String architecture, Nullable`1 disableUpdate, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.BrokerServer.<>c__DisplayClass9_0.<<GetRunnerMessageAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-12-02 15:42:00Z ERR  BrokerServer] #####################################################
+[2026-12-02 15:42:00Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[2026-12-02 15:42:00Z ERR  BrokerServer] #####################################################
+[2026-12-02 15:42:00Z ERR  BrokerServer] System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+[2026-12-02 15:42:00Z ERR  BrokerServer] #####################################################
+[2026-12-02 15:42:00Z ERR  BrokerServer] System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+[2026-12-02 15:42:00Z WARN BrokerServer] Back off 8.883 seconds before next retry. 4 attempt left.
+[2026-12-02 15:42:00Z INFO BrokerMessageListener] Get messages has been cancelled using local token source. Continue to get messages with new status.
+[2026-12-02 15:42:02Z INFO BrokerMessageListener] Acknowledging runner request '6c7ef877-9b6a-523d-9a22-5010e8dcfd5b'.
+[2026-12-02 15:42:02Z INFO ConfigurationStore] HasCredentials()
+[2026-12-02 15:42:02Z INFO ConfigurationStore] stored True
+[2026-12-02 15:42:02Z INFO CredentialManager] GetCredentialProvider
+[2026-12-02 15:42:02Z INFO CredentialManager] Creating type OAuth
+[2026-12-02 15:42:02Z INFO CredentialManager] Creating credential type: OAuth
+[2026-12-02 15:42:02Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 15:42:02Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 15:42:02Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 15:42:02Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 15:42:04Z INFO JobDispatcher] Job request 0 for plan 096e517a-a9d6-8e3e-bf8e-4af45949337f job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b received.
+[2026-12-02 15:42:04Z INFO JobDispatcher] Pull OrchestrationId 096e517a-a9d6-8e3e-bf8e-4af45949337f.sonarqube.__default from JWT claims
+[2026-12-02 15:42:04Z INFO BrokerMessageListener] Received job status event. JobState: Busy
+[2026-12-02 15:42:04Z INFO BrokerMessageListener] _getMessagesTokenSource is already disposed.
+[2026-12-02 15:42:04Z INFO JobDispatcher] Job request d50f925f-e04d-5944-96cb-3d6a0fc35348 processed succeed.
+[2026-12-02 15:42:04Z INFO Terminal] WRITE LINE: 2026-12-02 15:42:04Z: Running job: sonarqube
+[2026-12-02 15:42:04Z INFO JobDispatcher] Start renew job request 0 for job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b.
+[2026-12-02 15:42:05Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 3:52:05 PM
+[2026-12-02 15:42:05Z INFO HostContext] Well known directory 'Bin': 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin\Runner.Worker.exe'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 2484 2492'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\bin'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2026-12-02 15:42:05Z INFO ProcessInvokerWrapper] Process started with process id 14576, waiting for process exit.
+[2026-12-02 15:42:05Z INFO JobDispatcher] Send job request message to worker for job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b.
+[2026-12-02 15:42:05Z INFO ProcessChannel] Sending message of length 29582, with hash 'd0b612d39edd72560a7515cf882e3d56f168476fe1ebdd10a2862dcf0eeecfac'
+[2026-12-02 15:42:05Z INFO JobNotification] Entering JobStarted Notification
+[2026-12-02 15:42:05Z INFO JobNotification] Entering StartMonitor
+[2026-12-02 15:43:05Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 3:53:05 PM
+[2026-12-02 15:44:05Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 3:54:05 PM
+[2026-12-02 15:45:06Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 3:55:06 PM
+[2026-12-02 15:46:06Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 3:56:06 PM
+[2026-12-02 15:47:06Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 3:57:06 PM
+[2026-12-02 15:48:07Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 3:58:07 PM
+[2026-12-02 15:49:07Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 3:59:07 PM
+[2026-12-02 15:50:07Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:00:07 PM
+[2026-12-02 15:51:07Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:01:07 PM
+[2026-12-02 15:52:08Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:02:08 PM
+[2026-12-02 15:53:08Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:03:08 PM
+[2026-12-02 15:54:08Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:04:08 PM
+[2026-12-02 15:55:08Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:05:08 PM
+[2026-12-02 15:56:09Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:06:09 PM
+[2026-12-02 15:56:13Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\Sistemas\Desktop\dependencycheck_sonarqube_react\.credentials_rsaparams
+[2026-12-02 15:56:13Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-12-02 15:57:09Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:07:09 PM
+[2026-12-02 15:58:10Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:08:10 PM
+[2026-12-02 15:59:12Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:09:10 PM
+[2026-12-02 16:00:12Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:10:12 PM
+[2026-12-02 16:01:12Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:11:12 PM
+[2026-12-02 16:02:13Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:12:13 PM
+[2026-12-02 16:03:13Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:13:13 PM
+[2026-12-02 16:04:16Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:14:16 PM
+[2026-12-02 16:05:16Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:15:16 PM
+[2026-12-02 16:06:17Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:16:17 PM
+[2026-12-02 16:07:17Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:17:17 PM
+[2026-12-02 16:08:18Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:18:18 PM
+[2026-12-02 16:09:18Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:19:18 PM
+[2026-12-02 16:10:18Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:20:18 PM
+[2026-12-02 16:11:18Z INFO JobDispatcher] Successfully renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b, job is valid till 12/2/2026 4:21:18 PM
+[2026-12-02 16:11:56Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 16:11:56Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-02 16:11:56Z INFO ProcessInvokerWrapper] Finished process 14576 with exit code 102, and elapsed time 00:29:51.6206486.
+[2026-12-02 16:11:56Z INFO JobDispatcher] Worker finished for job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b. Code: 102
+[2026-12-02 16:11:56Z INFO JobDispatcher] finish job request for job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b with result: Failed
+[2026-12-02 16:11:56Z INFO Terminal] WRITE LINE: 2026-12-02 16:11:56Z: Job sonarqube completed with result: Failed
+[2026-12-02 16:11:56Z INFO JobDispatcher] Stop renew job request for job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b.
+[2026-12-02 16:11:56Z INFO JobDispatcher] job renew has been cancelled, stop renew job 6c7ef877-9b6a-523d-9a22-5010e8dcfd5b.
+[2026-12-02 16:11:56Z INFO JobNotification] Entering JobCompleted Notification
+[2026-12-02 16:11:56Z INFO JobNotification] Entering EndMonitor
+[2026-12-02 16:11:56Z INFO BrokerMessageListener] Received job status event. JobState: Online
+[2026-12-02 16:11:56Z WARN GitHubActionsService] GET request to https://broker.actions.githubusercontent.com/message?sessionId=bc62e686-256d-4277-b3ca-440beaed9fbd&status=Busy&runnerVersion=2.338.2&os=Windows&architecture=X64&disableUpdate=false has been cancelled.
+[2026-12-02 16:11:56Z ERR  BrokerServer] Catch exception during request
+[2026-12-02 16:11:56Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpRequestMessage message, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Uri requestUri, HttpContent content, IEnumerable`1 queryParameters, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at GitHub.Actions.RunService.WebApi.BrokerHttpClient.GetRunnerMessageAsync(Nullable`1 sessionId, String runnerVersion, Nullable`1 status, String os, String architecture, Nullable`1 disableUpdate, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.BrokerServer.<>c__DisplayClass9_0.<<GetRunnerMessageAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-12-02 16:11:56Z ERR  BrokerServer] #####################################################
+[2026-12-02 16:11:56Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[2026-12-02 16:11:56Z ERR  BrokerServer] #####################################################
+[2026-12-02 16:11:56Z ERR  BrokerServer] System.IO.IOException: Unable to read data from the transport connection: La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación..
+ ---> System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+[2026-12-02 16:11:56Z ERR  BrokerServer] #####################################################
+[2026-12-02 16:11:56Z ERR  BrokerServer] System.Net.Sockets.SocketException (995): La operación de E/S se anuló por una salida de subproceso o por una solicitud de aplicación.
+[2026-12-02 16:11:56Z WARN BrokerServer] Back off 10.082 seconds before next retry. 4 attempt left.
+[2026-12-02 16:11:56Z INFO BrokerMessageListener] Get messages has been cancelled using local token source. Continue to get messages with new status.
