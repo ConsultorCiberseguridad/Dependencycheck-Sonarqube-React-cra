@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-        Pipeline de Dependency check, sonarQube y creacion de buil y deploy a Github page - V7
+        Pipeline de Dependency check, sonarQube y creacion de buil y deploy a Github page - V8
       </header>
     </div>
   );
