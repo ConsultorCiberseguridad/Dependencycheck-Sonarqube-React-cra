@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 21,
+  "agentName": "dependencychecksonarqubereact",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus10.actions.githubusercontent.com/IShMqXnyOboouoGWrjO7P3nR0c7KmgEuoWB3uDPqN9wjpcapmv/",
+  "gitHubUrl": "https://github.com/ConsultorCiberseguridad/Dependencycheck-Sonarqube-React-cra",
+  "workFolder": "_work",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}

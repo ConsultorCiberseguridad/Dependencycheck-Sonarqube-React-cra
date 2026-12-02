@@ -1,0 +1,128 @@
+name: Dependency-Check -> SonarQube -> Build -> Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  dependency-check:
+    runs-on: [self-hosted, Windows, X64]
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Instalar dependencias
+        shell: cmd
+        run: npm ci
+
+      - name: Ejecutar OWASP Dependency-Check (bloquea CVSS >= 7.0)
+        shell: cmd
+        run: |
+          if exist dependency-check-suppressions.xml (
+            dependency-check.bat --project "dependencycheck_sonarqube_react" --scan . --exclude "**/node_modules/**" --exclude "**/build/**" --suppression .\dependency-check-suppressions.xml --failOnCVSS 7 --out .\dc-report --format HTML --format JSON
+          ) else (
+            dependency-check.bat --project "dependencycheck_sonarqube_react" --scan . --exclude "**/node_modules/**" --exclude "**/build/**" --failOnCVSS 7 --out .\dc-report --format HTML --format JSON
+          )
+
+      - name: Guardar copia del reporte en carpeta local
+        if: always()
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"
+          $destinoLocal = "C:\ReportesDC\dependencycheck_sonarqube_react"
+          if (Test-Path ".\dc-report") {
+            New-Item -ItemType Directory -Path $destinoLocal -Force | Out-Null
+            Copy-Item -Path ".\dc-report\*" -Destination $destinoLocal -Recurse -Force
+            Write-Host "Reporte copiado en: $destinoLocal"
+          } else {
+            Write-Warning "No se encontró la carpeta .\dc-report para copiar."
+          }
+
+      - name: Alerta por vulnerabilidades Altas o Críticas
+        if: failure()
+        shell: powershell
+        run: |
+          $msg = "ALERTA DE SEGURIDAD: Se detectaron vulnerabilidades con CVSS >= 7.0 en 'dependencycheck_sonarqube_react'. Pipeline detenido antes de SonarQube, build y deploy. Revisá C:\ReportesDC\dependencycheck_sonarqube_react."
+          Write-Host "::error::$msg"
+
+  sonarqube:
+    needs: dependency-check
+    runs-on: [self-hosted, Windows, X64]
+    steps:
+      - name: Clonar repositorio con historial completo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Instalar dependencias
+        shell: cmd
+        run: npm ci
+
+      - name: Ejecutar análisis SonarQube y esperar Quality Gate
+        uses: SonarSource/sonarqube-scan-action@master
+        with:
+          skipSignatureVerification: true
+          args: >
+            -Dsonar.qualitygate.wait=true
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
+
+      - name: Alerta si SonarQube falla o no pasa Quality Gate
+        if: failure()
+        shell: powershell
+        run: |
+          $msg = "ALERTA DE CALIDAD/SEGURIDAD: SonarQube detectó problemas o no superó el Quality Gate en 'dependencycheck_sonarqube_react'. Pipeline detenido antes del build y deploy."
+          Write-Host "::error::$msg"
+
+  build-and-deploy:
+    needs: [dependency-check, sonarqube]
+    runs-on: [self-hosted, Windows, X64]
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Instalar dependencias
+        shell: cmd
+        run: npm ci
+
+      - name: Compilar aplicación Create React App
+        shell: cmd
+        run: |
+          set CI=false&& npm run build
+          if exist build\index.html (
+            echo Build generado correctamente en .\build
+          ) else (
+            echo No se encontro build\index.html && exit /b 1
+          )
+
+      - name: Publicar build en GitHub Pages (rama gh-pages)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build
+          force_orphan: true
