@@ -28,6 +28,7 @@ jobs:
         run: npm ci
 
       - name: Ejecutar OWASP Dependency-Check (bloquea CVSS >= 7.0)
+        id: dc_scan
         shell: cmd
         run: |
           if exist dependency-check-suppressions.xml (
@@ -51,10 +52,17 @@ jobs:
           }
 
       - name: Alerta por vulnerabilidades Altas o Críticas
-        if: failure()
+        if: failure() && steps.dc_scan.outcome == 'failure'
         shell: powershell
         run: |
           $msg = "ALERTA DE SEGURIDAD: Se detectaron vulnerabilidades con CVSS >= 7.0 en 'dependencycheck_sonarqube_react'. Pipeline detenido antes de SonarQube, build y deploy. Revisá C:\ReportesDC\dependencycheck_sonarqube_react."
+          Write-Host "::error::$msg"
+
+      - name: Alerta por error de configuración o dependencias
+        if: failure() && steps.dc_scan.outcome != 'failure'
+        shell: powershell
+        run: |
+          $msg = "ERROR DE EJECUCION: Falló un paso previo al escaneo de Dependency-Check (checkout, Node.js o npm ci) en 'dependencycheck_sonarqube_react'."
           Write-Host "::error::$msg"
 
   sonarqube:
