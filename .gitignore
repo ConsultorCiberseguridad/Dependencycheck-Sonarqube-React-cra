@@ -21,3 +21,18 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# GitHub Actions self-hosted runner
+_work/
+bin/
+externals/
+*.zip
+.runner
+.credentials
+.credentials_rsaparams
+.env
+.path
+config.cmd
+run.cmd
+run-helper.*
+env.sh
