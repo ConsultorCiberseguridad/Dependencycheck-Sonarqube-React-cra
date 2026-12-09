@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Dependencycheck-Sonarqube-React-cra/static/css/main.f855e6bc.css",
+    "main.js": "/Dependencycheck-Sonarqube-React-cra/static/js/main.37a400fa.js",
+    "static/js/453.7dde9d63.chunk.js": "/Dependencycheck-Sonarqube-React-cra/static/js/453.7dde9d63.chunk.js",
+    "index.html": "/Dependencycheck-Sonarqube-React-cra/index.html",
+    "main.f855e6bc.css.map": "/Dependencycheck-Sonarqube-React-cra/static/css/main.f855e6bc.css.map",
+    "main.37a400fa.js.map": "/Dependencycheck-Sonarqube-React-cra/static/js/main.37a400fa.js.map",
+    "453.7dde9d63.chunk.js.map": "/Dependencycheck-Sonarqube-React-cra/static/js/453.7dde9d63.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.37a400fa.js"
+  ]
+}
