@@ -10,7 +10,7 @@
 [![React](https://img.shields.io/badge/Frontend-Create%20React%20App-61DAFB?style=for-the-badge&logo=react&logoColor=black)](#-arquitectura-del-flujo)
 [![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)](#-despliegue-en-github-pages)
 
-**Análisis de Composición de Software (SCA), análisis estático y Quality Gate con SonarQube, resguardo local de reportes y despliegue continuo en GitHub Pages sobre runner self-hosted en Windows.**
+**Análisis de Composición de Software (SCA) con Dependency Check, análisis estático y Quality Gate con SonarQube, resguardo local de reportes y despliegue continuo en GitHub Pages sobre runner self-hosted en Windows.**
 
 </div>
 
@@ -23,7 +23,7 @@ Este proyecto implementa un flujo **DevSecOps** de Integración Continua y Despl
 El workflow encadena tres etapas secuenciales (**`dependency-check` → `sonarqube` → `build-and-deploy`**) para auditar las dependencias del proyecto, evaluar la calidad y seguridad del código fuente con **SonarQube** (incluyendo espera del **Quality Gate**), conservar los reportes **HTML** y **JSON** de Dependency-Check en disco local y publicar la compilación de **Create React App** en la rama `gh-pages` para **GitHub Pages**.
 
 > [!IMPORTANT]
-> **Puertas de Calidad y Seguridad (*Quality & Security Gates*):** El job `sonarqube` depende de `dependency-check`, y el job `build-and-deploy` depende de ambos (`needs: [dependency-check, sonarqube]`). Si falla el escaneo/umbral de Dependency-Check o no se supera el Quality Gate de SonarQube, se emite una alerta en consola y se detiene el despliegue a **GitHub Pages**. *(Nota: en la configuración actual del workflow, cuando no existe `dependency-check-suppressions.xml`, `--failOnCVSS` está configurado en `10` para pruebas de flujo completo; ajustalo a `7` para bloquear vulnerabilidades Altas y Críticas con CVSS ≥ 7.0).*
+> **Puertas de Calidad y Seguridad (*Quality & Security Gates*):** El job `sonarqube` depende de `dependency-check`, y el job `build-and-deploy` depende de ambos (`needs: [dependency-check, sonarqube]`). Si falla el escaneo/umbral de Dependency-Check o no se supera el Quality Gate de SonarQube, se emite una alerta en consola y se detiene el despliegue a **GitHub Pages**. *(Nota: en la configuración actual del workflow, cuando no existe `dependency-check-suppressions.xml`, `--failOnCVSS` está configurado en `7` para bloquear vulnerabilidades Altas y Críticas con CVSS ≥ 7.0).*
 
 ---
 
