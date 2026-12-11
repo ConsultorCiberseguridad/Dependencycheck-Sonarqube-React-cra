@@ -34,7 +34,7 @@ jobs:
           if exist dependency-check-suppressions.xml (
             dependency-check.bat --project "dependencycheck_sonarqube_react" --scan . --exclude "**/node_modules/**" --exclude "**/build/**" --suppression .\dependency-check-suppressions.xml --failOnCVSS 7 --out .\dc-report --format HTML --format JSON
           ) else (
-            dependency-check.bat --project "dependencycheck_sonarqube_react" --scan . --exclude "**/node_modules/**" --exclude "**/build/**" --failOnCVSS 10 --out .\dc-report --format HTML --format JSON
+            dependency-check.bat --project "dependencycheck_sonarqube_react" --scan . --exclude "**/node_modules/**" --exclude "**/build/**" --failOnCVSS 7 --out .\dc-report --format HTML --format JSON
           )
 
       - name: Guardar copia del reporte en carpeta local
