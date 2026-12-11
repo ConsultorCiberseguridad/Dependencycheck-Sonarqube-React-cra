@@ -1,70 +1,59 @@
-# Getting Started with Create React App
+<div align="center">
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 🛡️ Pipeline CI/CD Local: DevSecOps con OWASP Dependency-Check, SonarQube & React
 
-## Available Scripts
+[![Estado del Pipeline](https://img.shields.io/badge/Pipeline-Operativo%20%26%20Funcional-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white)](../../actions)
+[![Runner](https://img.shields.io/badge/Runner-Self--Hosted%20Windows%20X64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#-requisitos-y-entorno-local)
+[![OWASP Dependency-Check](https://img.shields.io/badge/OWASP%20Dependency--Check-SCA%20%7C%20CVSS-d73a49?style=for-the-badge&logo=owasp&logoColor=white)](#-etapas-del-pipeline)
+[![SonarQube](https://img.shields.io/badge/SonarQube-SAST%20%26%20Quality%20Gate-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)](#-etapas-del-pipeline)
+[![Node.js](https://img.shields.io/badge/Node.js-v20-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](#-requisitos-y-entorno-local)
+[![React](https://img.shields.io/badge/Frontend-Create%20React%20App-61DAFB?style=for-the-badge&logo=react&logoColor=black)](#-arquitectura-del-flujo)
+[![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)](#-despliegue-en-github-pages)
 
-In the project directory, you can run:
+**Análisis de Composición de Software (SCA), análisis estático y Quality Gate con SonarQube, resguardo local de reportes y despliegue continuo en GitHub Pages sobre runner self-hosted en Windows.**
 
-### `npm start`
+</div>
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📌 Descripción General
 
-### `npm test`
+Este proyecto implementa un flujo **DevSecOps** de Integración Continua y Despliegue Continuo (**CI/CD**) ejecutado sobre un **runner `self-hosted` en Windows (`[self-hosted, Windows, X64]`)**.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+El workflow encadena tres etapas secuenciales (**`dependency-check` → `sonarqube` → `build-and-deploy`**) para auditar las dependencias del proyecto, evaluar la calidad y seguridad del código fuente con **SonarQube** (incluyendo espera del **Quality Gate**), conservar los reportes **HTML** y **JSON** de Dependency-Check en disco local y publicar la compilación de **Create React App** en la rama `gh-pages` para **GitHub Pages**.
 
-### `npm run build`
+> [!IMPORTANT]
+> **Puertas de Calidad y Seguridad (*Quality & Security Gates*):** El job `sonarqube` depende de `dependency-check`, y el job `build-and-deploy` depende de ambos (`needs: [dependency-check, sonarqube]`). Si falla el escaneo/umbral de Dependency-Check o no se supera el Quality Gate de SonarQube, se emite una alerta en consola y se detiene el despliegue a **GitHub Pages**. *(Nota: en la configuración actual del workflow, cuando no existe `dependency-check-suppressions.xml`, `--failOnCVSS` está configurado en `10` para pruebas de flujo completo; ajustalo a `7` para bloquear vulnerabilidades Altas y Críticas con CVSS ≥ 7.0).*
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🔄 Arquitectura del Flujo
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```mermaid
+flowchart TD
+    A[🚀 Push a main o workflow_dispatch] --> B[💻 Runner Self-Hosted Windows X64]
+    B --> C[📦 Job 1: dependency-check<br/>Checkout + Node 20 + npm ci]
+    C --> D[🔍 OWASP Dependency-Check<br/>Reportes HTML y JSON]
 
-### `npm run eject`
+    D -. "if: always()" .-> E[(📂 Copia Local<br/>C:\ReportesDC\dependencycheck_sonarqube_react)]
+    D -- "❌ Falla / Umbral" --> F[🚨 Alerta ::error:: en GitHub Actions]
+    D -- "✅ Superado" --> G[🔎 Job 2: sonarqube<br/>Checkout fetch-depth: 0 + npm ci]
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+    G --> H[📊 SonarQube Scan<br/>-Dsonar.qualitygate.wait=true]
+    H -- "❌ Falla / Quality Gate" --> I[🚨 Alerta Calidad/Seguridad]
+    H -- "✅ Quality Gate OK" --> J[⚛️ Job 3: build-and-deploy<br/>npm run build]
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+    J --> K[🌐 Publicar ./build en rama gh-pages<br/>peaceiris/actions-gh-pages@v4]
+    K --> L[🟢 Sitio Actualizado en GitHub Pages]
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+    F --> M[🛑 Pipeline Detenido]
+    I --> M
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+    style A fill:#1f6feb,stroke:#58a6ff,color:#fff
+    style D fill:#9e6a03,stroke:#d29922,color:#fff
+    style H fill:#1b6ca8,stroke:#58a6ff,color:#fff
+    style F fill:#b62324,stroke:#f85149,color:#fff
+    style I fill:#b62324,stroke:#f85149,color:#fff
+    style M fill:#b62324,stroke:#f85149,color:#fff
+    style E fill:#30363d,stroke:#8b949e,color:#fff
+    style L fill:#238636,stroke:#3fb950,color:#fff
